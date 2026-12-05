@@ -81,7 +81,7 @@ inherit desktop rpm xdg
 
 DESCRIPTION="Cloud storage desktop client for Internxt Drive"
 HOMEPAGE="https://internxt.com/"
-SRC_URI="https://github.com/internxt/drive-desktop-linux/releases/download/${PV}/internxt-${PV}.x86_64.rpm -> ${P}.x86_64.rpm"
+SRC_URI="https://github.com/internxt/drive-desktop-linux/releases/download/v${PV}/internxt-${PV}.x86_64.rpm -> ${P}.x86_64.rpm"
 
 S="${WORKDIR}"
 
@@ -174,6 +174,8 @@ pkg_postinst() {
 pkg_postrm() {
 	xdg_pkg_postrm
 }
+
+
 ```
 
 ### 4. Implementation Details & Phase Hooks Explained
